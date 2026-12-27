@@ -1,0 +1,36 @@
+name: Bug report
+description: Something works in a different way than the documentation says
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        This issue is public. Replace private names, paths, hosts and tokens with invented ones.
+        A security problem goes through the Security tab of the repository instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Paste the command and its whole output.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      description: The commands from an empty directory, or the file that causes it, with invented data.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Operating system, runtime version, and the coding agent or browser if one is involved
+    validations:
+      required: true

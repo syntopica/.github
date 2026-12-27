@@ -1,0 +1,11 @@
+name: Question
+description: Something the documentation does not answer
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What are you trying to do?
+      description: What you want, what you tried, and the page you read. This issue is public.
+    validations:
+      required: true
