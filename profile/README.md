@@ -14,8 +14,10 @@ Coding agents are fast, but two things keep projects from getting anywhere: they
 
 - [brain](https://github.com/syntopica/brain) - a personal wiki an agent maintains and a person owns: synthesized, cross-linked Markdown pages, with index, link graph, lint and doctor.
 - [atrium](https://github.com/syntopica/atrium) - retrieval over your own agent conversation history, served over MCP, so past decisions and fixes come back when they matter.
+- [scribe](https://github.com/syntopica/scribe) - read-only capture of conversations from Claude Code, Codex, Cursor and other agents into one redacted archive, which atrium indexes.
 - [clips](https://github.com/syntopica/clips) - turns saved web content into cited wiki pages through a model, with validation and human diff approval.
 - [clipper](https://github.com/syntopica/clipper) (Chrome extension) and [capture](https://github.com/syntopica/capture) (phone URL inbox) feed it. Both need a fork and a deployment of your own.
+- [memory-bench](https://github.com/syntopica/memory-bench) - a benchmark for agent memory systems in Spanish and English. Early: it measures source discovery against a lexical baseline; answer scoring is not built yet.
 
 ### Backlog: work that doesn't get lost
 
@@ -25,5 +27,10 @@ Coding agents are fast, but two things keep projects from getting anywhere: they
 
 - [agents](https://github.com/syntopica/agents) - the agent control plane: rules, skills and a workflow engine that enforce planning, testing and review across Claude Code, Codex and other IDEs.
 - [codeality](https://github.com/syntopica/codeality) - shared engineering standards as installable packages (ESLint, Prettier, TypeScript) plus project templates, so agents have a bar they must pass.
+
+### Operations: running it on your own machines
+
+- [orbit](https://github.com/syntopica/orbit) - a control panel for a Syntopica instance: what each component is doing, what failed and what is waiting for a person.
+- [worker](https://github.com/syntopica/worker) - a background processor for heavy AI jobs: it uses your idle machines first, then free and quota-limited providers, with privacy rules per job.
 
 [test-data](https://github.com/syntopica/test-data) is a synthetic instance for exercising the engines.
