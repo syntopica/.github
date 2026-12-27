@@ -17,6 +17,10 @@ Coding agents are fast, but two things keep projects from getting anywhere: they
 - [clips](https://github.com/syntopica/clips) - turns saved web content into cited wiki pages through a model, with validation and human diff approval.
 - [clipper](https://github.com/syntopica/clipper) (Chrome extension) and [capture](https://github.com/syntopica/capture) (phone URL inbox) feed it. Both need a fork and a deployment of your own.
 
+### Backlog: work that doesn't get lost
+
+- [tadu](https://github.com/syntopica/tadu) - a task backlog that lives in your git repository: agents record the bugs and follow-up work they find, and the next session, another agent or you picks them up. A CLI, an MCP server and a local kanban board; `uv tool install tadu`.
+
 ### Quality: code that holds up
 
 - [agents](https://github.com/syntopica/agents) - the agent control plane: rules, skills and a workflow engine that enforce planning, testing and review across Claude Code, Codex and other IDEs.
